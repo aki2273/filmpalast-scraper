@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+.DS_Store
+
+# Generated output files
+content.txt
+*.xlsx
+
+# Backup folders
+untitled folder/
